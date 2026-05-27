@@ -1,0 +1,647 @@
+{
+  "source_model": "LogisticRegression",
+  "threshold": 0.4,
+  "n_multi_label_documents": 75,
+  "documents": [
+    {
+      "true_label": "sport",
+      "predicted_labels": [
+        {
+          "label": "sport",
+          "probability": 0.42875735493851114
+        },
+        {
+          "label": "world",
+          "probability": 0.40187980272980994
+        }
+      ],
+      "entropy": 1.1472418137050888,
+      "n_predicted_labels": 2,
+      "text_preview": "cm spoils cotter finale rashad jordan moved over from his position in catholic memorial cover zone defense and welcomed jim cotter into retirement"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4280345131327465
+        },
+        {
+          "label": "business",
+          "probability": 0.4052821313258824
+        }
+      ],
+      "entropy": 1.136810744620605,
+      "n_predicted_labels": 2,
+      "text_preview": "for jobs brazilians desert their cities growing number of brazilians are finding it increasingly difficult to get good jobs in big metropolitan areas like so paulo and rio de janeiro and are looking elsewhere"
+    },
+    {
+      "true_label": "world",
+      "predicted_labels": [
+        {
+          "label": "world",
+          "probability": 0.43327570452948394
+        },
+        {
+          "label": "business",
+          "probability": 0.4007418523378429
+        }
+      ],
+      "entropy": 1.1262894183003938,
+      "n_predicted_labels": 2,
+      "text_preview": "hipc has not lived up to expectation unctad the united nations conference on trade and development unctad report on economic development in africa has criticised the eligibility and debt sustainability criteria of the hipc initiative saying they are arbitrary ..."
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.4421043204597195
+        },
+        {
+          "label": "world",
+          "probability": 0.40339234555133363
+        }
+      ],
+      "entropy": 1.121235940302375,
+      "n_predicted_labels": 2,
+      "text_preview": "doorstep delivery protesters demonstrated outside the milan courthouse where judge ruled that two former grant thornton auditors should stand trial in january for their part in the collapse of italian food group parmalat"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4408541378316381
+        },
+        {
+          "label": "world",
+          "probability": 0.41184446035999783
+        }
+      ],
+      "entropy": 1.1105111891574495,
+      "n_predicted_labels": 2,
+      "text_preview": "act now on biological weapons the threat of biological weapons is real and needs to be tackled now medical experts warn"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "world",
+          "probability": 0.44152050720821645
+        },
+        {
+          "label": "tech",
+          "probability": 0.4008728269755478
+        }
+      ],
+      "entropy": 1.1098555019101493,
+      "n_predicted_labels": 2,
+      "text_preview": "voter registrations in las vegas possibly trashed ex employees of company called voters outreach of america aka america votes claim that voter registrations in las vegas have been trashed the article recommends that people make sure they re registered to vote ..."
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4325912951704902
+        },
+        {
+          "label": "world",
+          "probability": 0.4277840277802264
+        }
+      ],
+      "entropy": 1.096704696534899,
+      "n_predicted_labels": 2,
+      "text_preview": "problems abound in election system when americans go to the polls in november they will confront voting system beset by many of the same problems that produced the bitterly disputed outcome four years ago"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "world",
+          "probability": 0.43477682499404136
+        },
+        {
+          "label": "tech",
+          "probability": 0.42866819108231
+        }
+      ],
+      "entropy": 1.0905056449770516,
+      "n_predicted_labels": 2,
+      "text_preview": "chernobyl caused sweden cancers study suggests more than cancer cases in northern sweden may be caused by the chernobyl disaster"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.43161149485474176
+        },
+        {
+          "label": "tech",
+          "probability": 0.4250580347398756
+        }
+      ],
+      "entropy": 1.086550894135769,
+      "n_predicted_labels": 2,
+      "text_preview": "oracle moves one step closer in its bid to take over rival oracle proclaimed symbolic victory saturday after percent of peoplesoft stockholders accepted its billion takeover offer"
+    },
+    {
+      "true_label": "world",
+      "predicted_labels": [
+        {
+          "label": "world",
+          "probability": 0.4504480492616078
+        },
+        {
+          "label": "business",
+          "probability": 0.41553536357963583
+        }
+      ],
+      "entropy": 1.0842714644218157,
+      "n_predicted_labels": 2,
+      "text_preview": "efforts to remove fear of china among asean even as smaller countries of the member asean grouping have expressed reservations about the proposed free trade area fta with china as it will put them at great disadvantage efforts are on to remove their misgivings"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.44019998238808183
+        },
+        {
+          "label": "tech",
+          "probability": 0.4323770341537562
+        }
+      ],
+      "entropy": 1.0732198660414132,
+      "n_predicted_labels": 2,
+      "text_preview": "ihs energy acquiert cambridge energy research associates cera houston business wire sept operazione crea una centrale globale per analisi strategica el approfondimento del settore energetico ihs energy fonte globale leader di software analisi informazioni"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.45646390597722786
+        },
+        {
+          "label": "tech",
+          "probability": 0.4055609551380545
+        }
+      ],
+      "entropy": 1.0599018150211346,
+      "n_predicted_labels": 2,
+      "text_preview": "bill gates gets million mails day microsoft chairman bill gates speaks at meeting part of the quot futurshow quot technology fair in milan italy thursday nov"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.45686109606591196
+        },
+        {
+          "label": "world",
+          "probability": 0.4011754307235336
+        }
+      ],
+      "entropy": 1.054668798777254,
+      "n_predicted_labels": 2,
+      "text_preview": "bosch to hire software engineers in india by next year afp afp german maker of car parts and electrical household goods robert bosch said it will hire software professionals by next year at its indian software and engineering centre"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.44003296182885415
+        },
+        {
+          "label": "business",
+          "probability": 0.42428156733607514
+        }
+      ],
+      "entropy": 1.0449898231739905,
+      "n_predicted_labels": 2,
+      "text_preview": "google roadshows left small investors out reuters reuters the initial public offering of internet search engine google inc goog was billed as bonanza for millions of investors but the little guy with check in hand was left out of the party"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "world",
+          "probability": 0.4432608352746469
+        },
+        {
+          "label": "tech",
+          "probability": 0.4406269586752393
+        }
+      ],
+      "entropy": 1.0362042814801176,
+      "n_predicted_labels": 2,
+      "text_preview": "link between migraine endometriosis found there evidence of possible link between endometriosis and migraine says an italian study in the latest issue of human reproduction"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.47945476507693163
+        },
+        {
+          "label": "business",
+          "probability": 0.41172307570968547
+        }
+      ],
+      "entropy": 1.03283871314393,
+      "n_predicted_labels": 2,
+      "text_preview": "edwards users still aren sold on peoplesoft takeover based on interviews with edwards users and an informal poll conducted by computerworld peoplesoft has yet to win over the new customer base it inherited after buying its former competitor one year ago"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.47794677098394295
+        },
+        {
+          "label": "business",
+          "probability": 0.41091482642161364
+        }
+      ],
+      "entropy": 1.0319659860383574,
+      "n_predicted_labels": 2,
+      "text_preview": "nokia philips and german public transport network operator rmv lt gt lt gt san jose calif business wire nov nokia royal philips electronics nyse phg aex phi together with rhein main verkehrsverbund rmv public transport authority for frankfurt greater"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.48148883083898897
+        },
+        {
+          "label": "tech",
+          "probability": 0.4151038193722282
+        }
+      ],
+      "entropy": 1.0217650651525163,
+      "n_predicted_labels": 2,
+      "text_preview": "ec supports special interests of rivals microsoft microsoft will argue that the market for media players is much more varied than the european commission claims when the two meet in court at the end of the week"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4834979375352073
+        },
+        {
+          "label": "business",
+          "probability": 0.41270699891500134
+        }
+      ],
+      "entropy": 1.0199118477653717,
+      "n_predicted_labels": 2,
+      "text_preview": "traded companies publicly traded companies command the most attention from investors and the media but don forget that business behemoths start somewhere"
+    },
+    {
+      "true_label": "world",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4514140334584853
+        },
+        {
+          "label": "business",
+          "probability": 0.4430180980164411
+        }
+      ],
+      "entropy": 1.0186563964964217,
+      "n_predicted_labels": 2,
+      "text_preview": "google shares surge nearly percent new york shares of google inc surged nearly percent in their market debut thursday in the culmination of unique and bumpy initial stock offering for the year old dot com dreamed up in college dorm room"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4825602286919823
+        },
+        {
+          "label": "business",
+          "probability": 0.4172231964104992
+        }
+      ],
+      "entropy": 1.0130015044583247,
+      "n_predicted_labels": 2,
+      "text_preview": "tsmc files another patent suit against smic taiwan semiconductor manufacturing co ltd tsmc of hsinchu taiwan has expanded its patent infringement fight against rival contract chip maker semiconductor manufacturing international corp"
+    },
+    {
+      "true_label": "world",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4858906902647722
+        },
+        {
+          "label": "business",
+          "probability": 0.4119984241337571
+        }
+      ],
+      "entropy": 1.0059567737682324,
+      "n_predicted_labels": 2,
+      "text_preview": "pricey drug trials turn up few new blockbusters the billion drug industry is stumbling badly in its core business of finding new medicines while aggressively marketing existing drugs"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.4844264100416044
+        },
+        {
+          "label": "world",
+          "probability": 0.42062328198175153
+        }
+      ],
+      "entropy": 1.0040618064673685,
+      "n_predicted_labels": 2,
+      "text_preview": "topics and in run up to debate jobs jobs and jobs senator john kerry will assail george bush tonight as the first president since herbert hoover to preside over four year term with fewer americans working than when he began"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4850981671738641
+        },
+        {
+          "label": "world",
+          "probability": 0.4232635781148923
+        }
+      ],
+      "entropy": 0.9955022206257674,
+      "n_predicted_labels": 2,
+      "text_preview": "surfing the tsunami tsunami series of large waves caused by the disruption of seawater is one of the many hazards of living on earth mega tsunami could cause death and destruction to both the eastern and western atlantic coasts"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4932872216427052
+        },
+        {
+          "label": "world",
+          "probability": 0.41959165906662405
+        }
+      ],
+      "entropy": 0.9842402618808228,
+      "n_predicted_labels": 2,
+      "text_preview": "comet smashed into southern germany in bc paris afp comet or asteroid smashed into modern day germany some years ago unleashing energy equivalent to thousands of atomic bombs scientists revealed the kilometre mile diameter rock wacked into southeastern bavaria..."
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4739540627773146
+        },
+        {
+          "label": "world",
+          "probability": 0.4460395705131683
+        }
+      ],
+      "entropy": 0.9708878944708197,
+      "n_predicted_labels": 2,
+      "text_preview": "nevada implements st touch screen voting machines with paper trail by rachel konrad carson city nev ap in what could become model for other states nevada voters on tuesday became the first in the nation to cast ballots in statewide election on computers that p..."
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.5024768404038811
+        },
+        {
+          "label": "business",
+          "probability": 0.41634068305828
+        }
+      ],
+      "entropy": 0.9706394255455928,
+      "n_predicted_labels": 2,
+      "text_preview": "idc raises estimate for pc sales growth in commercial pc shipments in the second quarter was the highest in that segment since the researcher says"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.47558513356968085
+        },
+        {
+          "label": "tech",
+          "probability": 0.4433163318763728
+        }
+      ],
+      "entropy": 0.9637317050056582,
+      "n_predicted_labels": 2,
+      "text_preview": "plus cendant reported to buy ebookers san francisco cbs mw not only did the word quot blog quot enter merriam webster dictionary this year but microsoft is getting on the personalized journal bandwagon"
+    },
+    {
+      "true_label": "sport",
+      "predicted_labels": [
+        {
+          "label": "sport",
+          "probability": 0.5132711677064766
+        },
+        {
+          "label": "tech",
+          "probability": 0.4052936869244824
+        }
+      ],
+      "entropy": 0.9629306748492686,
+      "n_predicted_labels": 2,
+      "text_preview": "midway sending an all out blitz new rated non nfl game will feature off field political fallout on field unnecessary roughness and post play partying at least one sports video game publisher in the industry isn bothered by the exclusive"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.49469897899309173
+        },
+        {
+          "label": "tech",
+          "probability": 0.41867603039723345
+        }
+      ],
+      "entropy": 0.9531299139332079,
+      "n_predicted_labels": 2,
+      "text_preview": "corning glass substrate shipments to increase in the company estimates shipments will grow this quarter with growth in shipments to taiwan based panel makers even though panel shipments from taiwan companies declined in july and august corning"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.48978549181157455
+        },
+        {
+          "label": "business",
+          "probability": 0.4400442628264633
+        }
+      ],
+      "entropy": 0.9455550449874739,
+      "n_predicted_labels": 2,
+      "text_preview": "toyota tunes in satellite radio auto maker toyota on tuesday entered into separate deals with rival satellite radio service providers sirius and xm under its agreement with sirius toyota will offer sirius satellite radio service either"
+    },
+    {
+      "true_label": "world",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.5081212952839422
+        },
+        {
+          "label": "business",
+          "probability": 0.41601796178057343
+        }
+      ],
+      "entropy": 0.9418642309004672,
+      "n_predicted_labels": 2,
+      "text_preview": "alcatel swings to profit ap ap french telecommunications equipment maker alcatel sa swung to profit in the third quarter helped by cost cutting and rebound in the mobile communications industry the company said thursday"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.5192725630262176
+        },
+        {
+          "label": "tech",
+          "probability": 0.4087168725954623
+        }
+      ],
+      "entropy": 0.9338481116447066,
+      "n_predicted_labels": 2,
+      "text_preview": "judge throws out claim against google ads google won major legal victory today when federal judge said the search engine could continue to sell ads triggered by searches using trademarked company names"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "world",
+          "probability": 0.49614607911753017
+        },
+        {
+          "label": "tech",
+          "probability": 0.439694383196115
+        }
+      ],
+      "entropy": 0.9269854696633311,
+      "n_predicted_labels": 2,
+      "text_preview": "bioterror plan frustrates industry ap ap when president bush signed project bioshield into law in july he said he was immediately making billion available to counter such anticipated threats as smallpox genetically engineered to render current vaccines useless"
+    },
+    {
+      "true_label": "business",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.48730224965560803
+        },
+        {
+          "label": "business",
+          "probability": 0.45192270131598367
+        }
+      ],
+      "entropy": 0.921571614537142,
+      "n_predicted_labels": 2,
+      "text_preview": "veteran inventor in market float trevor baylis the veteran inventor famous for creating the freeplay clockwork radio is planning to float his company on the stock market"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4763178278297569
+        },
+        {
+          "label": "business",
+          "probability": 0.4619739569955424
+        }
+      ],
+      "entropy": 0.9167103365476841,
+      "n_predicted_labels": 2,
+      "text_preview": "intel ceo says bush kerry ignore waning tech edge craig barrett of intel said the billion the us annually spends on farm subsidies should be spent on education and technology he asked quot what do you think the industry of the st century is going to be"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.5316105151446674
+        },
+        {
+          "label": "business",
+          "probability": 0.4026110879035623
+        }
+      ],
+      "entropy": 0.9147622585179126,
+      "n_predicted_labels": 2,
+      "text_preview": "com challenges cisco to router duel the smaller gear maker claims that its new routers will cost percent to percent less than similar offerings from the market leader"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "business",
+          "probability": 0.5087738511824129
+        },
+        {
+          "label": "tech",
+          "probability": 0.43514584405757883
+        }
+      ],
+      "entropy": 0.9057398657009769,
+      "n_predicted_labels": 2,
+      "text_preview": "nothing too discreet about diodes plans for continued success investor business daily investor business daily few years ago cell phone could go three days without battery recharge today it up to week and climbing says chen chief executive of chipmaker diodes"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.48903627732452853
+        },
+        {
+          "label": "business",
+          "probability": 0.455795220653399
+        }
+      ],
+      "entropy": 0.9026819862963612,
+      "n_predicted_labels": 2,
+      "text_preview": "sony readies high definition camcorder the electronics giant is betting that consumers are ready to spend couple grand to up the quality of their home movies"
+    },
+    {
+      "true_label": "tech",
+      "predicted_labels": [
+        {
+          "label": "tech",
+          "probability": 0.4900526667748436
+        },
+        {
+          "label": "business",
+          "probability": 0.456294065072451
+        }
+      ],
+      "entropy": 0.9013406485395675,
+      "n_predicted_labels": 2,
+      "text_preview": "almost million dell notebook adapters to be recalled the us consumer product safety commission in cooperation with the firms named below have announced the voluntary recall of the following consumer product"
+    }
+  ]
+}

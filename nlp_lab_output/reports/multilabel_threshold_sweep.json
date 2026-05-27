@@ -1,0 +1,50 @@
+{
+  "source_model": "LogisticRegression",
+  "n_test_documents": 5000,
+  "thresholds": [
+    {
+      "threshold": 0.1,
+      "avg_labels_per_doc": 1.5228,
+      "fraction_multi_label": 0.3554,
+      "macro_f1": 0.7755899866782041
+    },
+    {
+      "threshold": 0.15,
+      "avg_labels_per_doc": 1.3202,
+      "fraction_multi_label": 0.2528,
+      "macro_f1": 0.8345948134563669
+    },
+    {
+      "threshold": 0.2,
+      "avg_labels_per_doc": 1.2042,
+      "fraction_multi_label": 0.1818,
+      "macro_f1": 0.865536682954579
+    },
+    {
+      "threshold": 0.25,
+      "avg_labels_per_doc": 1.1242,
+      "fraction_multi_label": 0.1192,
+      "macro_f1": 0.8866533475789519
+    },
+    {
+      "threshold": 0.3,
+      "avg_labels_per_doc": 1.075,
+      "fraction_multi_label": 0.0746,
+      "macro_f1": 0.8956628004279922
+    },
+    {
+      "threshold": 0.35,
+      "avg_labels_per_doc": 1.0434,
+      "fraction_multi_label": 0.0434,
+      "macro_f1": 0.9000965168704684
+    },
+    {
+      "threshold": 0.4,
+      "avg_labels_per_doc": 1.015,
+      "fraction_multi_label": 0.015,
+      "macro_f1": 0.9023717701932628
+    }
+  ],
+  "best_threshold": 0.4,
+  "best_macro_f1": 0.9023717701932628
+}

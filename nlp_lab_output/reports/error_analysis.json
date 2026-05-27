@@ -1,0 +1,762 @@
+{
+  "MultinomialNB": {
+    "total_errors": 511,
+    "sample_errors": [
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 27,
+        "text_preview": "few tears shed for canceled comdex comdex veterans ponder freedom from the annual computing trade show which normally would be happening in sin city right about now"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 22,
+        "text_preview": "web romance fuels divorce rise websites which reunite old flames may be contributing to the highest uk divorce rate for seven years"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "sport",
+        "text_length_tokens": 26,
+        "text_preview": "redknapp appointed southampton boss afp afp harry redknapp was appointed manager of premiership strugglers southampton just two weeks after quitting their arch south coast rivals portsmouth"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 40,
+        "text_preview": "kyoto in sight talks begin in better climate reuters reuters conference on climate change opened on monday with delegates looking for any change in opposition to the kyoto protocol after president bush re election and russian ratification of the agreement"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "microsoft launches music store beta while the debut of the microsoft music store inevitably conjures up images of apple and microsoft going head to head for the hearts and wallets of consumers microsoft has made it clear that"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 19,
+        "text_preview": "how pumped up is baseball growing steroid scandal has entangled the sport biggest star and now washington wants reform"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 47,
+        "text_preview": "bleidt investors tell of promises shock on april bradford bleidt knelt down inside meeting hall in the masonic lodge in lynn placed his hands on bible and took solemn oath not to cheat wrong nor defraud quot fellow masons as he was inducted into the fraternal ..."
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 49,
+        "text_preview": "shakeout seen for high tech businesses industry watchers say report that ibm corp has put its once dominant personal computer business up for sale could signal the first move in broader consolidation destined to shrink the number of pc manufacturers by about t..."
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "tech",
+        "text_length_tokens": 32,
+        "text_preview": "unicef report bn children suffering more than half the world children are suffering extreme effects of poverty war and hiv aids denying them healthy and safe childhood according to report published today"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 34,
+        "text_preview": "australian prime minister admits funding pre election spam lt gt lt gt prime minister john howard came under fire friday for bankrolling pre election mail campaign carried out by company run by his son"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "tech",
+        "text_length_tokens": 17,
+        "text_preview": "emissions pact goes forward but the tougher work of cutting greenhouse gases under the kyoto protocol remains"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "business",
+        "text_length_tokens": 77,
+        "text_preview": "docs suggest tax breaks for exercise london money spent on sports and exercise should be tax deductible as part of national strategy to fight flab say doctors in britain who are grappling with one of the world most rapidly growing obesity epidemics ahead of da..."
+      },
+      {
+        "real_class": "sport",
+        "predicted_class": "tech",
+        "text_length_tokens": 34,
+        "text_preview": "tiger finds his swing at target we ve seen the smile more lately on access hollywood or the today show than walking up fairway but last week at sherwood country club it was different"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 23,
+        "text_preview": "is peoplesoft waiting for the right price company board member testifies in trial that sale would be possible if oracle ups its offer"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "sport",
+        "text_length_tokens": 47,
+        "text_preview": "drier times ahead in the west scientists unlock the rainfall history stored in tree rings and find evidence of long dry periods in the past that dwarf the current drought in the western united states the research hints at another monster drought to come by ste..."
+      }
+    ]
+  },
+  "ComplementNB": {
+    "total_errors": 525,
+    "sample_errors": [
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 22,
+        "text_preview": "web romance fuels divorce rise websites which reunite old flames may be contributing to the highest uk divorce rate for seven years"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "sport",
+        "text_length_tokens": 26,
+        "text_preview": "redknapp appointed southampton boss afp afp harry redknapp was appointed manager of premiership strugglers southampton just two weeks after quitting their arch south coast rivals portsmouth"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 40,
+        "text_preview": "kyoto in sight talks begin in better climate reuters reuters conference on climate change opened on monday with delegates looking for any change in opposition to the kyoto protocol after president bush re election and russian ratification of the agreement"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 37,
+        "text_preview": "dismay and sadness at jaguar decision news that the assembly of jaguar cars in coventry will stop was greeted with dismay locally today residents in the village of allesley where the browns lane factory is based expressed"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "microsoft launches music store beta while the debut of the microsoft music store inevitably conjures up images of apple and microsoft going head to head for the hearts and wallets of consumers microsoft has made it clear that"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 19,
+        "text_preview": "how pumped up is baseball growing steroid scandal has entangled the sport biggest star and now washington wants reform"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 47,
+        "text_preview": "bleidt investors tell of promises shock on april bradford bleidt knelt down inside meeting hall in the masonic lodge in lynn placed his hands on bible and took solemn oath not to cheat wrong nor defraud quot fellow masons as he was inducted into the fraternal ..."
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 49,
+        "text_preview": "shakeout seen for high tech businesses industry watchers say report that ibm corp has put its once dominant personal computer business up for sale could signal the first move in broader consolidation destined to shrink the number of pc manufacturers by about t..."
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 20,
+        "text_preview": "the sarbanes raiders sarbanes oxley is powerful tool for the sec it could also be very helpful for corporate raiders"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 34,
+        "text_preview": "australian prime minister admits funding pre election spam lt gt lt gt prime minister john howard came under fire friday for bankrolling pre election mail campaign carried out by company run by his son"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "tech",
+        "text_length_tokens": 17,
+        "text_preview": "emissions pact goes forward but the tougher work of cutting greenhouse gases under the kyoto protocol remains"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "business",
+        "text_length_tokens": 77,
+        "text_preview": "docs suggest tax breaks for exercise london money spent on sports and exercise should be tax deductible as part of national strategy to fight flab say doctors in britain who are grappling with one of the world most rapidly growing obesity epidemics ahead of da..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 23,
+        "text_preview": "is peoplesoft waiting for the right price company board member testifies in trial that sale would be possible if oracle ups its offer"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "sport",
+        "text_length_tokens": 47,
+        "text_preview": "drier times ahead in the west scientists unlock the rainfall history stored in tree rings and find evidence of long dry periods in the past that dwarf the current drought in the western united states the research hints at another monster drought to come by ste..."
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "world",
+        "text_length_tokens": 35,
+        "text_preview": "india deserves to be represented in un security council lt gt lt gt quot india with billion population ought to be represented in the un security council and involved in the process said tony blair"
+      }
+    ]
+  },
+  "LogisticRegression": {
+    "total_errors": 478,
+    "sample_errors": [
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 27,
+        "text_preview": "few tears shed for canceled comdex comdex veterans ponder freedom from the annual computing trade show which normally would be happening in sin city right about now"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "world",
+        "text_length_tokens": 26,
+        "text_preview": "do new drugs always have to cost so much some economists say the government can reduce pharmaceutical prices by changing how the nation pays for innovation"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 40,
+        "text_preview": "kyoto in sight talks begin in better climate reuters reuters conference on climate change opened on monday with delegates looking for any change in opposition to the kyoto protocol after president bush re election and russian ratification of the agreement"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "microsoft launches music store beta while the debut of the microsoft music store inevitably conjures up images of apple and microsoft going head to head for the hearts and wallets of consumers microsoft has made it clear that"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 19,
+        "text_preview": "how pumped up is baseball growing steroid scandal has entangled the sport biggest star and now washington wants reform"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 47,
+        "text_preview": "bleidt investors tell of promises shock on april bradford bleidt knelt down inside meeting hall in the masonic lodge in lynn placed his hands on bible and took solemn oath not to cheat wrong nor defraud quot fellow masons as he was inducted into the fraternal ..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 37,
+        "text_preview": "sounds like real desperation it hard to have sympathy for realnetworks quote chart and believe me as paying customer really trying the company is spending and losing lot of money to spruce up its image with consumers"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 49,
+        "text_preview": "shakeout seen for high tech businesses industry watchers say report that ibm corp has put its once dominant personal computer business up for sale could signal the first move in broader consolidation destined to shrink the number of pc manufacturers by about t..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 34,
+        "text_preview": "australian prime minister admits funding pre election spam lt gt lt gt prime minister john howard came under fire friday for bankrolling pre election mail campaign carried out by company run by his son"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "tech",
+        "text_length_tokens": 17,
+        "text_preview": "emissions pact goes forward but the tougher work of cutting greenhouse gases under the kyoto protocol remains"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 34,
+        "text_preview": "intermec suspends radio tag patent claims intermec the everett company that makes radio frequency sensor devices said yesterday it agreed to temporarily suspend its claims for intellectual property licenses as part of new standard"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "business",
+        "text_length_tokens": 77,
+        "text_preview": "docs suggest tax breaks for exercise london money spent on sports and exercise should be tax deductible as part of national strategy to fight flab say doctors in britain who are grappling with one of the world most rapidly growing obesity epidemics ahead of da..."
+      },
+      {
+        "real_class": "sport",
+        "predicted_class": "tech",
+        "text_length_tokens": 34,
+        "text_preview": "tiger finds his swing at target we ve seen the smile more lately on access hollywood or the today show than walking up fairway but last week at sherwood country club it was different"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 23,
+        "text_preview": "is peoplesoft waiting for the right price company board member testifies in trial that sale would be possible if oracle ups its offer"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 30,
+        "text_preview": "best buy initiates battle of the brands with hp and others offering direct sales the brick and mortar giant is fighting fire with fire offering its own products alongside theirs"
+      }
+    ]
+  },
+  "LinearSVC": {
+    "total_errors": 480,
+    "sample_errors": [
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 27,
+        "text_preview": "few tears shed for canceled comdex comdex veterans ponder freedom from the annual computing trade show which normally would be happening in sin city right about now"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 26,
+        "text_preview": "do new drugs always have to cost so much some economists say the government can reduce pharmaceutical prices by changing how the nation pays for innovation"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 40,
+        "text_preview": "kyoto in sight talks begin in better climate reuters reuters conference on climate change opened on monday with delegates looking for any change in opposition to the kyoto protocol after president bush re election and russian ratification of the agreement"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "microsoft launches music store beta while the debut of the microsoft music store inevitably conjures up images of apple and microsoft going head to head for the hearts and wallets of consumers microsoft has made it clear that"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 19,
+        "text_preview": "how pumped up is baseball growing steroid scandal has entangled the sport biggest star and now washington wants reform"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 47,
+        "text_preview": "bleidt investors tell of promises shock on april bradford bleidt knelt down inside meeting hall in the masonic lodge in lynn placed his hands on bible and took solemn oath not to cheat wrong nor defraud quot fellow masons as he was inducted into the fraternal ..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 37,
+        "text_preview": "sounds like real desperation it hard to have sympathy for realnetworks quote chart and believe me as paying customer really trying the company is spending and losing lot of money to spruce up its image with consumers"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 49,
+        "text_preview": "shakeout seen for high tech businesses industry watchers say report that ibm corp has put its once dominant personal computer business up for sale could signal the first move in broader consolidation destined to shrink the number of pc manufacturers by about t..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 34,
+        "text_preview": "australian prime minister admits funding pre election spam lt gt lt gt prime minister john howard came under fire friday for bankrolling pre election mail campaign carried out by company run by his son"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "tech",
+        "text_length_tokens": 17,
+        "text_preview": "emissions pact goes forward but the tougher work of cutting greenhouse gases under the kyoto protocol remains"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 34,
+        "text_preview": "intermec suspends radio tag patent claims intermec the everett company that makes radio frequency sensor devices said yesterday it agreed to temporarily suspend its claims for intellectual property licenses as part of new standard"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "business",
+        "text_length_tokens": 77,
+        "text_preview": "docs suggest tax breaks for exercise london money spent on sports and exercise should be tax deductible as part of national strategy to fight flab say doctors in britain who are grappling with one of the world most rapidly growing obesity epidemics ahead of da..."
+      },
+      {
+        "real_class": "sport",
+        "predicted_class": "tech",
+        "text_length_tokens": 34,
+        "text_preview": "tiger finds his swing at target we ve seen the smile more lately on access hollywood or the today show than walking up fairway but last week at sherwood country club it was different"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 23,
+        "text_preview": "is peoplesoft waiting for the right price company board member testifies in trial that sale would be possible if oracle ups its offer"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 30,
+        "text_preview": "best buy initiates battle of the brands with hp and others offering direct sales the brick and mortar giant is fighting fire with fire offering its own products alongside theirs"
+      }
+    ]
+  },
+  "SGDClassifier": {
+    "total_errors": 481,
+    "sample_errors": [
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 27,
+        "text_preview": "few tears shed for canceled comdex comdex veterans ponder freedom from the annual computing trade show which normally would be happening in sin city right about now"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 40,
+        "text_preview": "kyoto in sight talks begin in better climate reuters reuters conference on climate change opened on monday with delegates looking for any change in opposition to the kyoto protocol after president bush re election and russian ratification of the agreement"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "microsoft launches music store beta while the debut of the microsoft music store inevitably conjures up images of apple and microsoft going head to head for the hearts and wallets of consumers microsoft has made it clear that"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 19,
+        "text_preview": "how pumped up is baseball growing steroid scandal has entangled the sport biggest star and now washington wants reform"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 47,
+        "text_preview": "bleidt investors tell of promises shock on april bradford bleidt knelt down inside meeting hall in the masonic lodge in lynn placed his hands on bible and took solemn oath not to cheat wrong nor defraud quot fellow masons as he was inducted into the fraternal ..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 37,
+        "text_preview": "sounds like real desperation it hard to have sympathy for realnetworks quote chart and believe me as paying customer really trying the company is spending and losing lot of money to spruce up its image with consumers"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 49,
+        "text_preview": "shakeout seen for high tech businesses industry watchers say report that ibm corp has put its once dominant personal computer business up for sale could signal the first move in broader consolidation destined to shrink the number of pc manufacturers by about t..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 34,
+        "text_preview": "australian prime minister admits funding pre election spam lt gt lt gt prime minister john howard came under fire friday for bankrolling pre election mail campaign carried out by company run by his son"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "tech",
+        "text_length_tokens": 17,
+        "text_preview": "emissions pact goes forward but the tougher work of cutting greenhouse gases under the kyoto protocol remains"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 34,
+        "text_preview": "intermec suspends radio tag patent claims intermec the everett company that makes radio frequency sensor devices said yesterday it agreed to temporarily suspend its claims for intellectual property licenses as part of new standard"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "business",
+        "text_length_tokens": 77,
+        "text_preview": "docs suggest tax breaks for exercise london money spent on sports and exercise should be tax deductible as part of national strategy to fight flab say doctors in britain who are grappling with one of the world most rapidly growing obesity epidemics ahead of da..."
+      },
+      {
+        "real_class": "sport",
+        "predicted_class": "tech",
+        "text_length_tokens": 34,
+        "text_preview": "tiger finds his swing at target we ve seen the smile more lately on access hollywood or the today show than walking up fairway but last week at sherwood country club it was different"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 23,
+        "text_preview": "is peoplesoft waiting for the right price company board member testifies in trial that sale would be possible if oracle ups its offer"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 30,
+        "text_preview": "best buy initiates battle of the brands with hp and others offering direct sales the brick and mortar giant is fighting fire with fire offering its own products alongside theirs"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "world",
+        "text_length_tokens": 35,
+        "text_preview": "india deserves to be represented in un security council lt gt lt gt quot india with billion population ought to be represented in the un security council and involved in the process said tony blair"
+      }
+    ]
+  },
+  "LDA_only": {
+    "total_errors": 1073,
+    "sample_errors": [
+      {
+        "real_class": "world",
+        "predicted_class": "business",
+        "text_length_tokens": 32,
+        "text_preview": "republican national convention donors ap ap local committee helping the republican national committee hold its new york convention raised roughly million to million in private money for the event corporate donors include"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 27,
+        "text_preview": "few tears shed for canceled comdex comdex veterans ponder freedom from the annual computing trade show which normally would be happening in sin city right about now"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 22,
+        "text_preview": "web romance fuels divorce rise websites which reunite old flames may be contributing to the highest uk divorce rate for seven years"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "business",
+        "text_length_tokens": 26,
+        "text_preview": "redknapp appointed southampton boss afp afp harry redknapp was appointed manager of premiership strugglers southampton just two weeks after quitting their arch south coast rivals portsmouth"
+      },
+      {
+        "real_class": "sport",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "tennis needs instant replay blame chair umpire named mariana alves for professional tennis going to the use of instant replay because it coming when you screw up as badly as alves did tuesday night at the us open"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 44,
+        "text_preview": "fear is spread by body language study says the study shows that images of fear affect the emotional part of the brain since the link between the emotional brain and action is stronger than the link between the visual brain and action viewing fearful"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 40,
+        "text_preview": "kyoto in sight talks begin in better climate reuters reuters conference on climate change opened on monday with delegates looking for any change in opposition to the kyoto protocol after president bush re election and russian ratification of the agreement"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 37,
+        "text_preview": "dismay and sadness at jaguar decision news that the assembly of jaguar cars in coventry will stop was greeted with dismay locally today residents in the village of allesley where the browns lane factory is based expressed"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "microsoft launches music store beta while the debut of the microsoft music store inevitably conjures up images of apple and microsoft going head to head for the hearts and wallets of consumers microsoft has made it clear that"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 19,
+        "text_preview": "how pumped up is baseball growing steroid scandal has entangled the sport biggest star and now washington wants reform"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 47,
+        "text_preview": "bleidt investors tell of promises shock on april bradford bleidt knelt down inside meeting hall in the masonic lodge in lynn placed his hands on bible and took solemn oath not to cheat wrong nor defraud quot fellow masons as he was inducted into the fraternal ..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 37,
+        "text_preview": "laos defends dam project against environmental critics reuters reuters communist laos defended billion dollar hydro electric project on tuesday against activists who insist indochina biggest dam will be social and environmental disaster for the tiny impoverish..."
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "world",
+        "text_length_tokens": 33,
+        "text_preview": "us files wto case against europe over airbus aid update the us filed complaint at the world trade organization arguing that european union loans to aircraft maker airbus sas are an illegal subsidy"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 49,
+        "text_preview": "shakeout seen for high tech businesses industry watchers say report that ibm corp has put its once dominant personal computer business up for sale could signal the first move in broader consolidation destined to shrink the number of pc manufacturers by about t..."
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 20,
+        "text_preview": "the sarbanes raiders sarbanes oxley is powerful tool for the sec it could also be very helpful for corporate raiders"
+      }
+    ]
+  },
+  "LDA+TFIDF": {
+    "total_errors": 515,
+    "sample_errors": [
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 27,
+        "text_preview": "few tears shed for canceled comdex comdex veterans ponder freedom from the annual computing trade show which normally would be happening in sin city right about now"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 22,
+        "text_preview": "web romance fuels divorce rise websites which reunite old flames may be contributing to the highest uk divorce rate for seven years"
+      },
+      {
+        "real_class": "sport",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "tennis needs instant replay blame chair umpire named mariana alves for professional tennis going to the use of instant replay because it coming when you screw up as badly as alves did tuesday night at the us open"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 40,
+        "text_preview": "kyoto in sight talks begin in better climate reuters reuters conference on climate change opened on monday with delegates looking for any change in opposition to the kyoto protocol after president bush re election and russian ratification of the agreement"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "microsoft launches music store beta while the debut of the microsoft music store inevitably conjures up images of apple and microsoft going head to head for the hearts and wallets of consumers microsoft has made it clear that"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 19,
+        "text_preview": "how pumped up is baseball growing steroid scandal has entangled the sport biggest star and now washington wants reform"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 47,
+        "text_preview": "bleidt investors tell of promises shock on april bradford bleidt knelt down inside meeting hall in the masonic lodge in lynn placed his hands on bible and took solemn oath not to cheat wrong nor defraud quot fellow masons as he was inducted into the fraternal ..."
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 49,
+        "text_preview": "shakeout seen for high tech businesses industry watchers say report that ibm corp has put its once dominant personal computer business up for sale could signal the first move in broader consolidation destined to shrink the number of pc manufacturers by about t..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 34,
+        "text_preview": "australian prime minister admits funding pre election spam lt gt lt gt prime minister john howard came under fire friday for bankrolling pre election mail campaign carried out by company run by his son"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "tech",
+        "text_length_tokens": 17,
+        "text_preview": "emissions pact goes forward but the tougher work of cutting greenhouse gases under the kyoto protocol remains"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 34,
+        "text_preview": "intermec suspends radio tag patent claims intermec the everett company that makes radio frequency sensor devices said yesterday it agreed to temporarily suspend its claims for intellectual property licenses as part of new standard"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "business",
+        "text_length_tokens": 77,
+        "text_preview": "docs suggest tax breaks for exercise london money spent on sports and exercise should be tax deductible as part of national strategy to fight flab say doctors in britain who are grappling with one of the world most rapidly growing obesity epidemics ahead of da..."
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 23,
+        "text_preview": "is peoplesoft waiting for the right price company board member testifies in trial that sale would be possible if oracle ups its offer"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 30,
+        "text_preview": "best buy initiates battle of the brands with hp and others offering direct sales the brick and mortar giant is fighting fire with fire offering its own products alongside theirs"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "sport",
+        "text_length_tokens": 47,
+        "text_preview": "drier times ahead in the west scientists unlock the rainfall history stored in tree rings and find evidence of long dry periods in the past that dwarf the current drought in the western united states the research hints at another monster drought to come by ste..."
+      }
+    ]
+  },
+  "DeepPyTorchMLP": {
+    "total_errors": 528,
+    "sample_errors": [
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 40,
+        "text_preview": "kyoto in sight talks begin in better climate reuters reuters conference on climate change opened on monday with delegates looking for any change in opposition to the kyoto protocol after president bush re election and russian ratification of the agreement"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 38,
+        "text_preview": "microsoft launches music store beta while the debut of the microsoft music store inevitably conjures up images of apple and microsoft going head to head for the hearts and wallets of consumers microsoft has made it clear that"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 19,
+        "text_preview": "how pumped up is baseball growing steroid scandal has entangled the sport biggest star and now washington wants reform"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 47,
+        "text_preview": "bleidt investors tell of promises shock on april bradford bleidt knelt down inside meeting hall in the masonic lodge in lynn placed his hands on bible and took solemn oath not to cheat wrong nor defraud quot fellow masons as he was inducted into the fraternal ..."
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 49,
+        "text_preview": "shakeout seen for high tech businesses industry watchers say report that ibm corp has put its once dominant personal computer business up for sale could signal the first move in broader consolidation destined to shrink the number of pc manufacturers by about t..."
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "sport",
+        "text_length_tokens": 20,
+        "text_preview": "the sarbanes raiders sarbanes oxley is powerful tool for the sec it could also be very helpful for corporate raiders"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 27,
+        "text_preview": "oracle to pay billion to acquire peoplesoft accountingweb com dec after an emotional and often bitter month battle peoplesoft inc agreed to be acquired by oracle corp"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "world",
+        "text_length_tokens": 34,
+        "text_preview": "australian prime minister admits funding pre election spam lt gt lt gt prime minister john howard came under fire friday for bankrolling pre election mail campaign carried out by company run by his son"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "tech",
+        "text_length_tokens": 17,
+        "text_preview": "emissions pact goes forward but the tougher work of cutting greenhouse gases under the kyoto protocol remains"
+      },
+      {
+        "real_class": "world",
+        "predicted_class": "business",
+        "text_length_tokens": 77,
+        "text_preview": "docs suggest tax breaks for exercise london money spent on sports and exercise should be tax deductible as part of national strategy to fight flab say doctors in britain who are grappling with one of the world most rapidly growing obesity epidemics ahead of da..."
+      },
+      {
+        "real_class": "sport",
+        "predicted_class": "tech",
+        "text_length_tokens": 34,
+        "text_preview": "tiger finds his swing at target we ve seen the smile more lately on access hollywood or the today show than walking up fairway but last week at sherwood country club it was different"
+      },
+      {
+        "real_class": "tech",
+        "predicted_class": "business",
+        "text_length_tokens": 30,
+        "text_preview": "best buy initiates battle of the brands with hp and others offering direct sales the brick and mortar giant is fighting fire with fire offering its own products alongside theirs"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "world",
+        "text_length_tokens": 35,
+        "text_preview": "india deserves to be represented in un security council lt gt lt gt quot india with billion population ought to be represented in the un security council and involved in the process said tony blair"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "tech",
+        "text_length_tokens": 35,
+        "text_preview": "congress oks foreigners jobs washington congress is letting employers hire an additional foreign high tech workers under special visa program after businesses reached the annual ceiling on the first day of the government fiscal year"
+      },
+      {
+        "real_class": "business",
+        "predicted_class": "world",
+        "text_length_tokens": 29,
+        "text_preview": "congress votes to extend tax cuts the house and the senate overwhelmingly approved the billion measure sending president bush what would be his fourth tax cut in four years"
+      }
+    ]
+  }
+}
